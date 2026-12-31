@@ -3497,6 +3497,7 @@ module.exports = {
         items: [
           "smartui-running-your-first-project",
           "smartui-omni-projects",
+          "smartui-agent-plugin",
           "smartui-agent-skills",
           "smartui-mcp-guide",
           "smartui-guided-walkthrough",
